@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+          font-family: Arial, Helvetica, sans-serif;
+          text-align: center;
+          background: #f5f5f5;
+          margin: 0;
+          padding: 20px;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0px 4px 8px;
+            width: 300px;
+            padding: 20px;
+            text-align: center;
+        }
+        .card img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 10px;
+        }
+        
+        button {
+            background: #1877f2;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        button:hover {opacity: 0.8;}
+        a{
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>Popular social media platforms</h1>
+    <div class="container">
+       <div class="card">
+        <div class="logo-facebook"></div>
+        <h2>facebook</h2>
+        <p>Facebook is a social networking platform that allows people to connect with friends</p>
+        <img src="facebook-logo.png" alt="facebook">
+        <button style="background: #1877f2;"><a href="https://www.facebook.com/">Facebook</a></button>
+       </div>
+       <div class="card">
+        <div class="logo twitter"></div>
+        <h2>Twitter (x)</h2>
+        <p>Twitter known as X is alos a platform where peole/users share short messages</p>
+        <img src="Twitter-Logo.png" alt="twitter">
+        <button style="background: #1DA1F2;"><a href="https://twitter.com">twitter</a></button>
+    </div>
+    <div class="card">
+        <div class="logo instagram"></div>
+        <h2>instagram</h2>
+        <p>Instagram is a social network where people can post stories</p>
+        <img src="Instagram-Logo.png" alt="instagram">
+        <button style="background: #E1306C;"><a href="www.instagram.com">instagram</a></button>
+
+    </div>
+    </div>
+</body>
+</html>
